@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Combination Sum II](./LeetCode/Medium/Combination%20Sum%20II) - *Medium*
 - [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
 - [Min and Max in Array](./GeeksForGeeks/Easy/Min%20and%20Max%20in%20Array) - *Easy*
 - [Largest in Array](./GeeksForGeeks/Easy/Largest%20in%20Array) - *Easy*
